@@ -1,0 +1,67 @@
+[
+    {
+        "name": "Парацетамол",
+        "quantity": 20,
+        "expiry_date": "2026-03-10"
+    },
+    {
+        "name": "Ибупрофен",
+        "quantity": 15,
+        "expiry_date": "2025-12-01"
+    },
+    {
+        "name": "Цитрамон",
+        "quantity": 25,
+        "expiry_date": "2026-05-30"
+    },
+    {
+        "name": "Но-шпа",
+        "quantity": 18,
+        "expiry_date": "2026-01-15"
+    },
+    {
+        "name": "Аквамарис",
+        "quantity": 8,
+        "expiry_date": "2026-09-01"
+    },
+    {
+        "name": "Корвалол",
+        "quantity": 30,
+        "expiry_date": "2027-04-12"
+    },
+    {
+        "name": "Фестал",
+        "quantity": 22,
+        "expiry_date": "2026-10-22"
+    },
+    {
+        "name": "Смекта",
+        "quantity": 17,
+        "expiry_date": "2026-04-02"
+    },
+    {
+        "name": "Энтерол",
+        "quantity": 9,
+        "expiry_date": "2025-05-27"
+    },
+    {
+        "name": "Дротаверин",
+        "quantity": 16,
+        "expiry_date": "2027-02-14"
+    },
+    {
+        "name": "Аскорбин қышқылы",
+        "quantity": 40,
+        "expiry_date": "2027-06-05"
+    },
+    {
+        "name": "кетонаф",
+        "quantity": 7,
+        "expiry_date": "2025-06-08"
+    },
+    {
+        "name": "КЕТАРОЛ",
+        "quantity": 5,
+        "expiry_date": "2025-10-20"
+    }
+]
