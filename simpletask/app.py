@@ -356,7 +356,7 @@ tk.Button(frame, text="💾 CSV Экспорт", command=export_csv, width=14, b
 tk.Button(frame, text="📄 Есеп (TXT)", command=generate_report, width=14, bg="#82b3c9").grid(row=1, column=4, padx=5,
                                                                                             pady=5)
 
-# 3-қатар (Барлығын көрсету)
+# қатар (Барлығын көрсету)
 tk.Button(frame, text="🔄 Барлығын көрсету", command=refresh_table, width=16, bg="#c4d6f7").grid(row=2, column=0,
                                                                                                 columnspan=5, padx=5,
                                                                                                 pady=5)
